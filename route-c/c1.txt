@@ -1,0 +1,1 @@
+WARNING: This device has logged you unlocking it 214 times today; at 03:12 it will lock you out for your own good and file the incident under 'owner, unfixable'.
